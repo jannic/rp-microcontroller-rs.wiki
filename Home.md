@@ -15,3 +15,4 @@
 - maybe use the optimized functions provided in ROM?
   - also, the hardware integer divider, <https://github.com/raspberrypi/pico-sdk/blob/master/src/rp2_common/hardware_divider/include/hardware/divider.h>. Would need replacing intrinsics like __aeabi_idiv
 - replace [stage-2 boot loader from SDK](https://github.com/raspberrypi/pico-sdk/tree/master/src/rp2_common/boot_stage2) with a version written in rust
+- add [picotool compatible binary information](https://github.com/raspberrypi/picotool#binary-information)
