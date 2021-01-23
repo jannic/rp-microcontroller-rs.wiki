@@ -13,4 +13,5 @@
   - [cortex_m::interrupt::Mutex](https://docs.rs/cortex-m/0.7.0/cortex_m/interrupt/struct.Mutex.html) is not sufficient on multi-core systems
   - RTIC seems to have [experimental multi-core support](https://rtic.rs/0.5/book/en/homogeneous.html)
 - maybe use the optimized functions provided in ROM?
+  - also, the hardware integer divider, <https://github.com/raspberrypi/pico-sdk/blob/master/src/rp2_common/hardware_divider/include/hardware/divider.h>. Would need replacing intrinsics like __aeabi_idiv
 - replace [stage-2 boot loader from SDK](https://github.com/raspberrypi/pico-sdk/tree/master/src/rp2_common/boot_stage2) with a version written in rust
