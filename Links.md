@@ -5,3 +5,4 @@ Just a collection of links to (hopefully) useful pages with documentation etc.
 - <https://docs.rust-embedded.org/book/intro/index.html>
 - <https://developer.arm.com/ip-products/processors/cortex-m/cortex-m0-plus>
 - <https://developer.arm.com/documentation/ddi0419/c/Application-Level-Architecture/The-ARMv6-M-Instruction-Set>
+- <https://github.com/microsoft/uf2>
