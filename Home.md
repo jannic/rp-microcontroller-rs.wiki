@@ -3,6 +3,7 @@
 - [x] check if built firmware actually works
 - [ ] update startup code with rp2040 specific functions:
   - [ ] point VTOR to vector table in flash (instead of the one stored in ROM)
+  - [ ] or even better: copy vector table to RAM, for guaranteed low-latency access
   - [ ] handle second core in reset code
 - [x] build uf2 firmware package, probably using [uf2conv](https://github.com/sajattack/uf2conv-rs)
 - [ ] check if integration with cortex-m-rt is correct (eg. just providing a different link.x script)
