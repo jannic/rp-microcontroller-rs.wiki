@@ -5,6 +5,8 @@
   - [ ] point VTOR to vector table in flash (instead of the one stored in ROM)
   - [ ] or even better: copy vector table to RAM, for guaranteed low-latency access
   - [ ] handle second core in reset code
+  - [ ] check if SDK crt0 / runtime_init contain other important or interesting stuff
+    - [ ] install stack guard (MPU)
 - [x] build uf2 firmware package, probably using [uf2conv](https://github.com/sajattack/uf2conv-rs)
 - [ ] check if integration with cortex-m-rt is correct (eg. just providing a different link.x script)
 - [ ] wrap peripherals with safe abstractions from [embedded-hal](https://crates.io/crates/embedded-hal)
