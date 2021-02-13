@@ -2,7 +2,7 @@
 
 - [x] check if built firmware actually works
 - [ ] update startup code with rp2040 specific functions:
-  - [ ] point VTOR to vector table in flash (instead of the one stored in ROM)
+  - [x] point VTOR to vector table in flash (instead of the one stored in ROM) (done by stage2 boot loader)
   - [ ] or even better: copy vector table to RAM, for guaranteed low-latency access
   - [ ] handle second core in reset code
   - [ ] check if SDK crt0 / runtime_init contain other important or interesting stuff
